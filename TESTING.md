@@ -62,4 +62,4 @@ The 508 previously restored chart image assets and their mappings are removed fr
 
 Validation covers the focused browser journeys, not every possible interaction or native iOS/Android builds. The temporal-data audit covers identified source-code failure modes and safe display behaviour, not empirical recomputation on the unavailable review-level input. The original backend persists name and year through Settings, not role or email changes. The explanatory external module link still has no supplied destination. Live Gemini calls and notebook model inference were not tested or changed.
 
-This is a local academic prototype, not a security-audited production application. Confirm the dataset redistribution terms before publishing. Never commit local user records or API credentials. If the old repository was public, review the original account-containing history separately.
+This is a local academic prototype, not a security-audited production application.
